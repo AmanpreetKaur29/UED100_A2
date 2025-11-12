@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CommBank | Transactions</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <header>
+    <nav class="navbar">
+      
+        <h1>CommBank</h1>
+      </div>
+      <ul class="nav-links">
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="transaction.html" class="active">Transactions</a></li>
+        <li><a href="support.html">Support</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="form-container">
+    <h2>Transfer Money</h2>
+    <form id="transferForm">
+      <label>From Account:</label>
+      <select required>
+        <option>Checking Account</option>
+        <option>Savings Account</option>
+      </select>
+
+      <label>To Account:</label>
+      <input type="text" placeholder="Recipient Account Number" required />
+
+      <label>Amount ($):</label>
+      <input type="number" min="1" required />
+
+      <button type="submit">Confirm Transfer</button>
+      <p id="transferMessage"></p>
+    </form>
+  </main>
+
+  <footer>
+    <p>© 2025 Commonwealth Bank of Australia | Secure Banking</p>
+  </footer>
+
+  <script>
+    document.getElementById("transferForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      document.getElementById("transferMessage").textContent = "Transfer completed successfully!";
+      this.reset();
+    });
+  </script>
+</body>
+</html>

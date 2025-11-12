@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CommBank | Support</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <header>
+    <nav class="navbar">
+     
+        <h1>CommBank</h1>
+      </div>
+      <ul class="nav-links">
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="transaction.html">Transactions</a></li>
+        <li><a href="support.html" class="active">Support</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="form-container">
+    <h2>Contact Support</h2>
+    <form id="supportForm">
+      <label>Name:</label>
+      <input type="text" required />
+      <label>Email:</label>
+      <input type="email" required />
+      <label>Message:</label>
+      <textarea required></textarea>
+      <button type="submit">Submit</button>
+      <p id="supportMessage"></p>
+    </form>
+  </main>
+
+  <footer>
+    <p>© 2025 Commonwealth Bank of Australia | Secure Banking</p>
+  </footer>
+
+  <script>
+    document.getElementById("supportForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      document.getElementById("supportMessage").textContent = "Your message has been sent successfully!";
+      this.reset();
+    });
+  </script>
+</body>
+</html>
